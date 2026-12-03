@@ -4,15 +4,15 @@
   "strategy_id": "mexc_event_long_permission_filter_v1",
   "strategy_version": "mexc_event_long_permission_filter_v1",
   "event_type": "crypto_investment_decision",
-  "generated_at": "2026-12-02T08:55:41.967531+00:00",
-  "idempotency_key": "decision:mexc_event_long_permission_filter_v1:2026-12-02T08:00:00+00:00:perpetual",
+  "generated_at": "2026-12-03T11:26:37.857280+00:00",
+  "idempotency_key": "decision:mexc_event_long_permission_filter_v1:2026-12-03T11:00:00+00:00:perpetual",
   "source": {
     "exchange": [
       "mexc"
     ],
     "market": "perpetual",
     "interval": "1hour",
-    "closed_bar_timestamp": "2026-12-02T08:00:00+00:00",
+    "closed_bar_timestamp": "2026-12-03T11:00:00+00:00",
     "benchmark_symbol": "BTC_USDT",
     "symbols": [
       "BTC_USDT",
@@ -26,8 +26,8 @@
   "regime": {
     "label": "risk_off",
     "state": "normal",
-    "breadth": 0.3333333333333333,
-    "confidence": 0.6666666666666667,
+    "breadth": 0.0,
+    "confidence": 1.0,
     "realized_volatility": null,
     "volatility_percentile": null,
     "new_long_allowed": false,
@@ -36,22 +36,22 @@
   "ranking": [
     {
       "rank": 1,
-      "symbol": "SOL_USDT",
+      "symbol": "XRP_USDT",
       "score": 0.8,
       "eligible_long": false,
       "eligible_short": false
     },
     {
       "rank": 2,
-      "symbol": "XRP_USDT",
-      "score": 0.5,
+      "symbol": "ETH_USDT",
+      "score": 0.6000000000000001,
       "eligible_long": false,
       "eligible_short": false
     },
     {
       "rank": 3,
-      "symbol": "ETH_USDT",
-      "score": 0.2,
+      "symbol": "SOL_USDT",
+      "score": 0.1,
       "eligible_long": false,
       "eligible_short": false
     }
