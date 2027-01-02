@@ -4,15 +4,15 @@
   "strategy_id": "bitbank_event_long_permission_filter_v1",
   "strategy_version": "bitbank_event_long_permission_filter_v1",
   "event_type": "crypto_investment_decision",
-  "generated_at": "2027-01-02T03:23:53.677461+00:00",
-  "idempotency_key": "decision:bitbank_event_long_permission_filter_v1:2027-01-02T03:00:00+00:00:spot",
+  "generated_at": "2027-01-02T11:22:50.676757+00:00",
+  "idempotency_key": "decision:bitbank_event_long_permission_filter_v1:2027-01-02T11:00:00+00:00:spot",
   "source": {
     "exchange": [
       "bitbank"
     ],
     "market": "spot",
     "interval": "1hour",
-    "closed_bar_timestamp": "2027-01-02T03:00:00+00:00",
+    "closed_bar_timestamp": "2027-01-02T11:00:00+00:00",
     "benchmark_symbol": "btc_jpy",
     "symbols": [
       "btc_jpy"
